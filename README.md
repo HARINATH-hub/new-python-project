@@ -1,2 +1,2 @@
-# new-python-project
+# new-HTML-project
 This is my first project
